@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusão de Conta — TabelaFone</title>
+<meta name="description" content="Como solicitar a exclusão da sua conta e dos seus dados no TabelaFone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1A6BF5;
+    --background: #F2F2F7;
+    --surface: #FFFFFF;
+    --text-primary: #1A1A1A;
+    --text-secondary: #6B7280;
+    --border: #E5E7EB;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  .wrapper {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  .logo-dot {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 8px;
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin: 0;
+  }
+  .card {
+    background: var(--surface);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    padding: 28px 28px 8px;
+  }
+  section {
+    margin-bottom: 24px;
+  }
+  h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: var(--text-primary);
+  }
+  p, li {
+    font-size: 14px;
+    color: #374151;
+  }
+  ul, ol {
+    margin: 8px 0;
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .note {
+    background: #F2F7FF;
+    border: 1px solid #D6E6FF;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #1A1A1A;
+  }
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+  footer a {
+    margin: 0 6px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="logo-dot">TF</div>
+      <h1>Exclusão de Conta</h1>
+      <p class="updated">TabelaFone · Última atualização: 16 de julho de 2026</p>
+    </header>
+
+    <div class="card">
+      <section>
+        <h2>1. Sobre este documento</h2>
+        <p>
+          Este documento explica como você, usuário do aplicativo <strong>TabelaFone</strong>
+          (desenvolvido por <strong>TabelaFone</strong>, mesmo nome exibido na página "Detalhes
+          do app" na Google Play), pode solicitar a exclusão da sua conta e dos seus dados
+          pessoais.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Como excluir sua conta pelo aplicativo</h2>
+        <p>Siga os passos abaixo diretamente no app:</p>
+        <ol>
+          <li>Abra o app <strong>TabelaFone</strong> e faça login, se necessário;</li>
+          <li>Toque em <strong>Conta</strong>, na barra de navegação inferior;</li>
+          <li>Toque em <strong>Privacidade</strong>;</li>
+          <li>Toque em <strong>Excluir conta</strong>;</li>
+          <li>
+            Se você tiver uma assinatura ativa, o app solicitará que você a cancele primeiro em
+            <strong>Meu Plano</strong> (ou pelo portal de cobrança da Stripe) antes de prosseguir
+            com a exclusão;
+          </li>
+          <li>Confirme tocando em <strong>Excluir conta definitivamente</strong>.</li>
+        </ol>
+        <p>
+          A exclusão é <strong>imediata e irreversível</strong>: sua sessão é encerrada
+          automaticamente assim que a conta é removida.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Não tem mais acesso ao app?</h2>
+        <p>
+          Se você desinstalou o aplicativo ou não consegue fazer login, envie um e-mail para
+          <a href="mailto:contato@tabelafone.com">contato@tabelafone.com</a> com o assunto
+          <strong>"Exclusão de conta"</strong>, informando o nome completo e o e-mail cadastrado
+          na conta. Nossa equipe processará a solicitação e confirmará por e-mail assim que a
+          exclusão for concluída.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Dados excluídos</h2>
+        <p>Ao excluir sua conta, removemos permanentemente:</p>
+        <ul>
+          <li>Seus dados de autenticação (e-mail e senha) no Supabase Auth;</li>
+          <li>Seu perfil (nome completo, nome da loja, cidade, estado, Instagram, foto de perfil e biografia);</li>
+          <li>Suas contribuições de preço registradas na plataforma;</li>
+          <li>Seu histórico de consultas de preço;</li>
+          <li>Suas conexões de "seguir" (follows) na comunidade;</li>
+          <li>Seu token de notificação do dispositivo.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Dados retidos</h2>
+        <p>
+          Após a exclusão, seus dados pessoais são removidos ou anonimizados, exceto quando sua
+          retenção for exigida por lei — por exemplo, registros fiscais e de cobrança de
+          assinaturas, que podem ser mantidos pela Stripe (nosso processador de pagamentos) pelo
+          prazo exigido pela legislação tributária e financeira aplicável, mesmo após a exclusão
+          da sua conta no TabelaFone. O TabelaFone nunca armazena dados do seu cartão de crédito.
+        </p>
+        <div class="note">
+          Para mais detalhes sobre como tratamos dados pessoais, consulte nossa
+          <a href="https://tabelafone.github.io/legal/">Política de Privacidade</a>.
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <a href="https://tabelafone.github.io/legal/">Política de Privacidade</a> ·
+      <a href="https://tabelafone.github.io/legal/termos-de-uso/">Termos de Uso</a> ·
+      © 2026 TabelaFone. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>
